@@ -241,5 +241,3 @@ print(plot(vv, list(sepVgm, metricVgm), all=T, wireframe=T, zlim=c(0,120),
 ### code chunk number 32: st.Rnw:386-387 (eval = FALSE)
 ###################################################
 ## demo(gstat3D)
-
-

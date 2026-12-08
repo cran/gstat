@@ -46,5 +46,3 @@ dv = as.vector(d)
 mean(prv[dv > 0 & dv < 2.5])/2
 mean(prv[dv > 2.5 & dv < 7.5])/2
 mean(prv[dv > 7.5 & dv < 12.5])/2
-
-

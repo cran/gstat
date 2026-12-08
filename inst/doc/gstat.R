@@ -193,5 +193,3 @@ print(plot(v, g.fit))
 ### code chunk number 24: gstat.Rnw:318-319
 ###################################################
 print(plot(vgm.map, threshold = 5, col.regions = bpy.colors(), ylab = "", xlab = ""))
-
-
